@@ -1,5 +1,7 @@
 # Uniqueness of the scaled pair
 
+> **Folded and archived.** This repository has been folded into [HeywoodGeblomi/teichmuller-computational-notes](https://github.com/HeywoodGeblomi/teichmuller-computational-notes), which is now the front door for this work. This repository is archived (read-only) and kept as the record; nothing in it was deleted or changed apart from this note.
+
 This public repository certifies a **uniqueness lemma**, not a measurement of the global Masur–Veech average of \(\lambda_1^+\), \(\lambda_2^+\) on \(H_1^+\) of \(\Omega E_D(6)\). The average stays open. `promote_ready` stays `false`.
 
 If the positive parts are in ratio \(2:1\), and if the Eskin–Kontsevich–Zorich literature hypothesis `ekzSum` \(= 6/7\) is their sum, then the pair is uniquely \(4/7\) and \(2/7\). The closed geodesic supplies the ratio. EKZ supplies the sum.
